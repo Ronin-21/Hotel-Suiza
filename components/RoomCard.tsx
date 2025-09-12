@@ -42,9 +42,9 @@ export function RoomCard({
           </div>
         </div>
 
-        <div className="flex items-center justify-start mt-8">
+        {/* <div className="flex items-center justify-start mt-8">
           <MyButton href={"/habitaciones"}>Ver más</MyButton>
-        </div>
+        </div> */}
       </div>
     </div>
   );

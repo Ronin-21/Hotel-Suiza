@@ -3,10 +3,10 @@ import MyButton from "./MyButton";
 import FadeComponent from "./animations/FadeComponent";
 
 const images = [
-  { src: "/room-2.png", alt: "Habitaciones" },
-  { src: "/resto-8.png", alt: "Sala principal" },
+  { src: "/room-2.webp", alt: "Habitaciones" },
+  { src: "/resto-8.webp", alt: "Sala principal" },
   {
-    src: "/resto-6.png",
+    src: "/resto-6.webp",
     alt: "Restaurante",
   },
 ];
@@ -20,7 +20,7 @@ const GallerySection = () => {
             Nuestra Galería
           </h2>
           <p className="max-w-2xl mx-auto text-lg md:text-xl text-dark/60 font-secondary">
-            Descubrí la esencia del Hotel Principado en imágenes que reflejan
+            Descubrí la esencia del Hotel Suiza en imágenes que reflejan
             confort, estilo y hospitalidad
           </p>
         </div>
@@ -48,9 +48,9 @@ const GallerySection = () => {
             ))}
           </FadeComponent>
         </div>
-        <MyButton variant="secondary" className="self-center" href="/galeria">
+        {/* <MyButton variant="secondary" className="self-center" href="/galeria">
           Ver más
-        </MyButton>
+        </MyButton> */}
       </div>
     </section>
   );

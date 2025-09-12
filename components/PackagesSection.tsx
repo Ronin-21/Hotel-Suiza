@@ -7,7 +7,7 @@ const packages = [
     description:
       "Comenzá cada mañana con energía. Incluye un variado buffet de productos frescos, regionales y saludables",
     price: 15000,
-    image: "/resto-2.png",
+    image: "/resto-2.webp",
     features: [
       "Tv por cable",
       "Wifi",
@@ -22,7 +22,7 @@ const packages = [
     description:
       "La opción ideal para quienes desean combinar descanso y buena cocina. Incluye desayuno y una comida principal al día",
     price: 25000,
-    image: "/resto-3.png",
+    image: "/resto-3.webp",
     features: [
       "Tv por cable",
       "Wifi",
@@ -37,7 +37,7 @@ const packages = [
     description:
       "La experiencia más completa: desayuno, almuerzo y cena con menú variado y atención personalizada en cada servicio",
     price: 35000,
-    image: "/resto-4.png",
+    image: "/resto-4.webp",
     features: [
       "Tv por cable",
       "Wifi",

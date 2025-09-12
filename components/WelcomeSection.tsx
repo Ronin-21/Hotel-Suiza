@@ -4,7 +4,7 @@ import FadeComponent from "./animations/FadeComponent";
 
 const WelcomeSection = () => {
   return (
-    <section className="flex items-center justify-center py-20 bg-light">
+    <section id="nosotros" className="flex items-center justify-center py-20 bg-light">
       <div className="container px-4 sm:px-6 lg:px-8">
         <div className="grid items-center grid-cols-1 gap-12 lg:grid-cols-2">
           {/* images */}
@@ -17,7 +17,7 @@ const WelcomeSection = () => {
               className="h-[300px] md:h-[400px] w-full md:w-[600px] absolute bottom-0 rounded-lg shadow-lg shadow-dark/50 overflow-hidden"
             >
               <Image
-                src={"/hotel-1.png"}
+                src={"/hotel-1.webp"}
                 alt="Historia del Hotel Elegante"
                 fill
                 className="object-cover"
@@ -56,7 +56,7 @@ const WelcomeSection = () => {
                 caracteriza, servicios de primer nivel y el inconfundible relax
                 de las aguas termales. Aquí comienza tu experiencia de confort y
                 bienestar. <br />
-                Desde hace años, el Hotel Principado es sinónimo de descanso y
+                Desde hace años, el Hotel Suiza es sinónimo de descanso y
                 buena atención en la ciudad. Combinamos modernas instalaciones,
                 gastronomía regional y actividades para toda la familia, para
                 que tu estadía sea tan especial como la merecés. <br />
@@ -65,13 +65,13 @@ const WelcomeSection = () => {
                 termas.
               </p>
             </div>
-            <MyButton
+            {/* <MyButton
               variant="secondary"
               href="/nosotros"
               className="self-center md:self-start"
             >
               Leer más
-            </MyButton>
+            </MyButton> */}
           </div>
         </div>
       </div>

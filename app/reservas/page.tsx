@@ -4,7 +4,7 @@ export default function ReservationsPage() {
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <PagesHero bgUrl="/default-image.jpg" />
+      <PagesHero bgUrl="/pool-1.webp" />
 
       {/* Rooms Section */}
       <section className="px-4 pt-20 pb-40 bg-light">
@@ -16,7 +16,7 @@ export default function ReservationsPage() {
             Tu próxima experiencia en Termas comienza aquí
           </h4>
           <p className="max-w-3xl md:text-lg text-dark/60 md:mt-5">
-            Con pocos clics asegurá tu lugar en el Hotel Principado. Elegí tu
+            Con pocos clics asegurá tu lugar en el Hotel Suiza. Elegí tu
             habitación, seleccioná el régimen de comidas que prefieras y
             disfrutá del confort que merecés. Nuestro sistema de reservas es
             rápido, seguro y sin complicaciones.
@@ -25,7 +25,7 @@ export default function ReservationsPage() {
         <div className="w-full md:mt-10 mx-auto max-w-[1200px] h-auto">
           <div className="w-full overflow-hidden shadow-lg rounded-xl">
             <iframe
-              src="https://wubook.net/nneb/bk?f=today&n=1&ep=07b058c3&o=1.0.0.0"
+              src="https://wubook.net/nneb/bk/?ep=92d27fcf&lang=es&c=ARS&f=05%2F09%2F2025&t=06%2F09%2F2025&o=2.0.0.0 "
               title="Motor de reservas"
               className="w-full h-[600px] sm:h-[700px] md:h-[800px] border-0"
               loading="lazy"

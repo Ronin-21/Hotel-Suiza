@@ -13,7 +13,7 @@ interface Tab {
 
 const tabs: Tab[] = [
   { key: "habitaciones", label: "Habitaciones" },
-  { key: "patio", label: "Patio" },
+  { key: "patio", label: "Jardín" },
   { key: "spa", label: "Piscina" },
   { key: "salon", label: "Salón & Bar" },
 ];

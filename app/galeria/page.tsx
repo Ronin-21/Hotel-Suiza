@@ -16,7 +16,7 @@ export default function GalleryPage() {
             </h4>
             <p className="max-w-3xl mt-5 md:text-lg text-dark/60">
               Sumergite en nuestra galería y recorré los espacios del Hotel
-              Principado: habitaciones, piletas, restaurante y áreas de relax.
+              Suiza: habitaciones, piletas, restaurante y áreas de relax.
               Las fotos reflejan la calidez, elegancia y experiencias únicas que
               te esperan en Termas de Río Hondo
             </p>

@@ -8,9 +8,9 @@ import { default as MyButton } from "./MyButton";
 
 const navItems = [
   { href: "/", label: "Inicio" },
-  { href: "/nosotros", label: "Sobre Nosotros" },
-  { href: "/galeria", label: "Galería" },
-  { href: "/habitaciones", label: "Habitaciones" },
+  { href: "#nosotros", label: "Sobre Nosotros" },
+  { href: "#servicios", label: "Servicios" },
+  { href: "#ubicacion", label: "Ubicación" },
 ];
 
 const Navbar = () => {

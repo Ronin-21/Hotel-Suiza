@@ -11,9 +11,9 @@ import Link from "next/link";
 
 const navItems = [
   { href: "/", label: "Inicio" },
-  { href: "/nosotros", label: "Sobre Nosotros" },
-  { href: "/galeria", label: "Galería" },
-  { href: "/habitaciones", label: "Habitaciones" },
+  { href: "#nosotros", label: "Sobre Nosotros" },
+  { href: "#servicios", label: "Servicios" },
+  { href: "#ubicacion", label: "Ubicación" },
   { href: "/reservas", label: "Reservar Ahora" },
 ];
 
@@ -89,12 +89,12 @@ const Footer = () => {
               <div className="flex items-center">
                 <MapPin className="w-5 h-5 mr-3 text-secondary" />
                 <span className="text-light">
-                  Juan Bautista Alberdi 341, Termas de Río Hondo
+                  Suipacha y Antonino Taboada, Termas de Río Hondo
                 </span>
               </div>
               <div className="flex items-center">
                 <Phone className="w-5 h-5 mr-3 text-secondary" />
-                <span className="text-light">+54 9 (3858) 42-4147</span>
+                <span className="text-light">+54 9 (3858) 49-6805</span>
               </div>
               <div className="flex items-center">
                 <Mail className="w-5 h-5 mr-3 text-secondary" />
