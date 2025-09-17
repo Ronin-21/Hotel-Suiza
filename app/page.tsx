@@ -1,25 +1,21 @@
-import AmenitiesSection from "@/components/AmenitiesSection";
-import BannerSection from "@/components/BannerSection";
-import GallerySection from "@/components/GallerySection";
+import Banner from "@/components/Banner";
+import Gallery from "@/components/Gallery";
 import Hero from "@/components/Hero";
-import LocationSection from "@/components/LocationSection";
-import PackagesSection from "@/components/PackagesSection";
-import ServicesSection from "@/components/ServicesSection";
-import WelcomeSection from "@/components/WelcomeSection";
-import WhatsAppButton from "@/components/WhatsappButton";
+import Rooms from "@/components/Rooms";
+import Services from "@/components/Services";
+import Welcome from "@/components/Welcome";
+import WhatsappButton from "@/components/WhatsappButton";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-white">
-      {/* <Hero /> */}
-      <AmenitiesSection />
-      <WelcomeSection />
-      <GallerySection />
-      <ServicesSection />
-      <PackagesSection />
-      <BannerSection />
-      <LocationSection />
-      <WhatsAppButton phone={"+543858496805"} />
+    <main>
+      <Hero />
+      <Welcome />
+      <Banner />
+      <Services />
+      <Rooms />
+      <Gallery />
+      <WhatsappButton />
     </main>
   );
 }

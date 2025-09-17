@@ -1,165 +1,117 @@
-"use client";
-
-import {
-  Facebook,
-  Instagram,
-  Mail,
-  MapPin,
-  Phone,
-  Twitter,
-} from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import { FaFacebookF, FaInstagram, FaTiktok } from "react-icons/fa";
+import MyButton from "./MyButton";
 
 const Footer = () => {
-  // Función para desplazarse a una sección
-  const scrollToSection = (id: string) => {
-    if (typeof window !== "undefined") {
-      const element = document.getElementById(id);
-      if (element) {
-        element.scrollIntoView({ behavior: "smooth" });
-      }
-    }
-  };
-
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  };
-
   return (
-    <footer className="py-16 text-white bg-dark">
-      <div className="container px-4 mx-auto sm:px-6 lg:px-8 font-secondary">
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
-          {/* Logo & Social */}
-          <div>
+    <div className="flex flex-col items-center justify-center w-full bg-dark">
+      <div className="container flex flex-col md:flex-row items-center md:items-start justify-center md:justify-around gap-10 md:gap-0 h-full pt-10 px-6 md:px-0 text-base md:text-lg text-white">
+        {/* Logo y redes */}
+        <div className="flex flex-col items-center md:items-center justify-center text-center md:text-left">
+          <Link href={"/"}>
             <Image
-              src={"/logo.png"}
               alt="logo"
-              width={200}
-              height={100}
+              src={"/logo.png"}
               className="invert"
+              height={120}
+              width={150}
             />
-            <p className="my-5 italic text-light">
-              Relajate, disfrutá, repetí <br />
-              Escapate a Termas, viví el Panamericano!
-            </p>
-            <div className="flex space-x-4">
-              <Link
-                href="#"
-                className="transition-colors text-light hover:text-secondary"
-              >
-                <Facebook className="w-6 h-6" />
-              </Link>
-              <Link
-                href="#"
-                className="transition-colors text-light hover:text-secondary"
-              >
-                <Instagram className="w-6 h-6" />
-              </Link>
-              <Link
-                href="#"
-                className="transition-colors text-light hover:text-secondary"
-              >
-                <Twitter className="w-6 h-6" />
-              </Link>
-            </div>
+          </Link>
+          <div className="mt-4">
+            <MyButton content="Reservar ahora" link="/reservas" />
           </div>
-          {/* Nav Links */}
-          <div>
-            <h4 className="mb-4 text-xl font-semibold">Enlaces Rápidos</h4>
-            <div className="flex flex-col items-start gap-2">
-              <button
-                onClick={scrollToTop}
-                className="transition-colors duration-200 cursor-pointer text-light hover:text-secondary"
-              >
-                Inicio
-              </button>
-              <button
-                onClick={() => scrollToSection("galeria")}
-                className="transition-colors duration-200 cursor-pointer text-light hover:text-secondary"
-              >
-                Galería
-              </button>
-              <button
-                onClick={() => scrollToSection("servicios")}
-                className="transition-colors duration-200 cursor-pointer text-light hover:text-secondary"
-              >
-                Servicios
-              </button>
-              <button
-                onClick={() => scrollToSection("paquetes")}
-                className="transition-colors duration-200 cursor-pointer text-light hover:text-secondary"
-              >
-                Paquetes
-              </button>
-              <Link
-                href={"/reservas"}
-                className="transition-colors duration-200 text-light hover:text-secondary"
-              >
-                Reservar Ahora
-              </Link>
-            </div>
-          </div>
-          {/* Services */}
-          <div>
-            <h4 className="mb-4 text-xl font-semibold">Servicios</h4>
-            <ul className="space-y-2 text-light">
-              <li>Spa y Gimnasio</li>
-              <li>Restaurante</li>
-              <li>Shows y Recreación</li>
-              <li>Piletas y Sauna</li>
-              <li>Estacionamiento</li>
-            </ul>
-          </div>
-          {/* Contact */}
-          <div>
-            <h4 className="mb-4 text-xl font-semibold">Contacto</h4>
-            <div className="space-y-3">
-              <div className="flex items-center">
-                <MapPin className="w-5 h-5 mr-3 text-secondary" />
-                <span className="text-light">
-                  Suipacha y Antonino Taboada, Termas de Río Hondo
-                </span>
-              </div>
-              <div className="flex items-center">
-                <Phone className="w-5 h-5 mr-3 text-secondary" />
-                <span className="text-light">+54 9 (3858) 49-6805</span>
-              </div>
-              <div className="flex items-center">
-                <Mail className="w-5 h-5 mr-3 text-secondary" />
-                <span className="text-light">
-                  ideasdelnortesrl@yahoo.com.ar
-                </span>
-              </div>
-            </div>
+          <div className="flex items-center justify-center gap-4 text-xl md:text-2xl mt-4">
+            <Link
+              href={"/"}
+              className="hover:text-primary transition-colors duration-100"
+            >
+              <FaFacebookF />
+            </Link>
+            <Link
+              href={"/"}
+              className="hover:text-primary transition-colors duration-100"
+            >
+              <FaInstagram />
+            </Link>
+            <Link
+              href={"/"}
+              className="hover:text-primary transition-colors duration-100"
+            >
+              <FaTiktok />
+            </Link>
           </div>
         </div>
-        {/* Copyright */}
-        <div className="pt-8 mt-12 text-center border-t border-gray-800">
-          <p className="text-sm text-white md:text-base">
-            © 2025 Hotel City · Todos los derechos reservados · Sitio
-            desarrollado por
-            <Link
-              href={"https://ronin-webdesign.vercel.app/"}
-              target="_blank"
-              className="transition-all duration-100 text-secondary hover:font-semibold"
-            >
-              {" "}
-              Ronin WebDesign{" "}
-            </Link>
-            · Powered by
-            <Link
-              href={"https://www.aldereteinformatica.com.ar"}
-              target="_blank"
-              className="transition-all duration-100 text-secondary hover:font-semibold"
-            >
-              {" "}
-              Alderete Informática
-            </Link>
-          </p>
+
+        {/* Links */}
+        <div className="flex flex-col items-center md:items-center justify-center gap-2 text-center md:text-left">
+          <p className="mb-4 text-lg md:text-2xl font-semibold">Links</p>
+          <Link
+            href={"/"}
+            className="hover:text-primary transition-colors duration-100"
+          >
+            Inicio
+          </Link>
+          <Link
+            href={"/nosotros"}
+            className="hover:text-primary transition-colors duration-100"
+          >
+            Historia
+          </Link>
+        </div>
+
+        {/* Ayuda */}
+        <div className="flex flex-col items-center md:items-center justify-center gap-2 text-center md:text-left">
+          <p className="mb-4 text-lg md:text-2xl font-semibold">Ayuda</p>
+          <Link
+            href={"/contacto"}
+            className="hover:text-primary transition-colors duration-100"
+          >
+            Contacto
+          </Link>
+          <Link
+            href={"/"}
+            className="hover:text-primary transition-colors duration-100"
+          >
+            Política de privacidad
+          </Link>
+        </div>
+
+        {/* Contactos */}
+        <div className="flex flex-col items-center md:items-center justify-center gap-2 text-center md:text-left">
+          <p className="mb-4 text-lg md:text-2xl font-semibold">Contáctos</p>
+          <p>Suipacha y Antonino Taboada</p>
+          <p>Las Termas de Rio Hondo - Sgo. del Estero</p>
+          <p>+54 9 3858 49-6805</p>
+          <p>reservas@gattellaindustriaturistica.com</p>
         </div>
       </div>
-    </footer>
+
+      {/* Derechos y autoría */}
+      <div className="pb-8 pt-6 mt-2 text-center border-primary/50 border-t-2 px-4">
+        <p className="text-sm md:text-base text-white">
+          © 2025 Hotel Suiza · Todos los derechos reservados · Sitio
+          desarrollado por
+          <Link
+            href={"https://ronin-webdesign.vercel.app/"}
+            target="_blank"
+            className="text-primary hover:font-semibold transition-all duration-100"
+          >
+            {" "}
+            Ronin WebDesign{" "}
+          </Link>
+          · Powered by
+          <Link
+            href={"https://www.aldereteinformatica.com.ar"}
+            target="_blank"
+            className="text-primary hover:font-semibold transition-all duration-100"
+          >
+            {" "}
+            Alderete Informática
+          </Link>
+        </p>
+      </div>
+    </div>
   );
 };
 

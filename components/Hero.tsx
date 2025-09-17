@@ -1,42 +1,38 @@
 import Image from "next/image";
-import FadeComponent from "./animations/FadeComponent";
 
 const Hero = () => {
   return (
-    <section
-      id="inicio"
-      className="relative flex items-center justify-start overflow-hidden min-h-dvh"
-    >
+    <div className="relative min-h-dvh md:bg-fixed">
       {/* Imagen de fondo optimizada */}
       <Image
         src="/lobby-3.webp"
-        alt="Vista exterior del Grand Hotel Suiza"
+        alt="Vista exterior del Grand Hotel Panamericano"
         fill
         priority
         quality={75}
         className="object-cover"
       />
-
       {/* Overlay */}
-      <div className="absolute inset-0 z-0 bg-black/60" />
-
-      {/* Contenido */}
-      <div>
-        <FadeComponent
-          cascade={true}
-          damping={0.2}
-          direction="down"
-          className="max-w-5xl px-4 mx-auto text-white text-shadow-md text-shadow-dark/50 md:ml-40"
-        >
-          <h1 className="mb-6 text-5xl font-semibold md:text-8xl font-hero">
-            Tu escapada ideal comienza aquí
-          </h1>
-          <h2 className="max-w-3xl text-xl italic font-semibold leading-relaxed md:text-3xl font-secondary text-secondary">
-            Confort, gastronomía y relax termal en pleno centro de Termas
+      <div className="absolute inset-0 flex items-center justify-center px-4 bg-black/60">
+        <div className="flex flex-col items-center justify-center h-full gap-4 text-center text-white sm:gap-5 text-shadow-lg text-shadow-black/50">
+          {/* Subtítulo */}
+          <h2 className="text-xl sm:text-2xl md:text-2xl font-medium animate-fade-down animate-once animate-duration-[3000ms]">
+            Viví Termas de Rio Hondo!
           </h2>
-        </FadeComponent>
+
+          {/* Título principal */}
+          <h1 className="text-6xl md:text-8xl font-bold animate-fade-down animate-once animate-duration-[2000ms] font-title max-w-3xl">
+            Hotel <span className="text-primary">Suiza</span> Termal
+          </h1>
+
+          {/* Texto descriptivo */}
+          <p className="w-full mt-3 text-base md:max-w-xl sm:mt-5 sm:text-lg md:text-xl">
+            Disfrutá del equilibrio perfecto entre descanso, bienestar y
+            calidez.
+          </p>
+        </div>
       </div>
-    </section>
+    </div>
   );
 };
 
